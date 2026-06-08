@@ -6,7 +6,7 @@ import { FaLinkedin, FaDownload } from "react-icons/fa6";
 import SectionTitle from "../components/SectionTitle";
 import SkillsSection from "../components/SkillsSection";
 
-import resume from "../assets/resume/Manan_Pandya_Resume.pdf";
+import resume from "../assets/resume/Manan_Pandya.pdf";
 
 function Home() {
   return (
